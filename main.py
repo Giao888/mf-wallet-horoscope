@@ -1,3 +1,7 @@
+"""A wallet horoscope for next week — a make.fun entry.
+
+Writes the horoscope line to entry.txt.
+"""
 import os
 
 TEXT = 'This week: you sell the bottom, buy the top, and call both strategy. Mercury accepts no responsibility.'
